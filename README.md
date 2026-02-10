@@ -62,5 +62,5 @@ droidbot -a <path_to_apk> -o <output_dir> -policy "ad-oriented"
 For canvas-based apps:
 ```
 python yolo_server.py
-droidbot -a <path_to_apk> -o <output_dir> -policy "ad-oriented -cv"
+droidbot -a <path_to_apk> -o <output_dir> -policy "ad-oriented" -cv
 ```
