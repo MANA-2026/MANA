@@ -1,0 +1,29 @@
+{
+  "apk_hash": "C7C8DDFD9245CA2B2CBDB076AC7BA8ED279BE983C3747858BB696F3A2CB32E27",
+  "app_info": {
+    "package_name": "com.GlassFrogGames.VMS2Goog",
+    "main_activity": "com.gamesalad.player.GSGameWrapperActivity"
+  },
+  "ad_libraries": [],
+  "ad_components": [
+    {
+      "type": "manifest_component",
+      "name": "com.facebook.ads.AudienceNetworkActivity"
+    },
+    {
+      "type": "manifest_component",
+      "name": "com.chartboost.sdk.CBImpressionActivity"
+    },
+    {
+      "type": "manifest_component",
+      "name": "com.google.android.gms.ads.AdActivity"
+    }
+  ],
+  "ad_layouts": [],
+  "state_ad_scores": {},
+  "visited_states": [],
+  "discovered_ads": [],
+  "ad_network_traffic": [],
+  "ad_related_activities": [],
+  "potential_ad_triggers": []
+}

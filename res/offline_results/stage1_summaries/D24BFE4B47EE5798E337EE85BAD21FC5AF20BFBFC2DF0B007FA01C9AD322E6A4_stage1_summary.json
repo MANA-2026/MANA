@@ -1,0 +1,403 @@
+{
+  "apk_hash": "D24BFE4B47EE5798E337EE85BAD21FC5AF20BFBFC2DF0B007FA01C9AD322E6A4",
+  "app_info": {
+    "package_name": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting",
+    "main_activity": "com.skull.coloringbook.MainActivity"
+  },
+  "ad_libraries": [],
+  "ad_components": [
+    {
+      "type": "manifest_component",
+      "name": "com.facebook.ads.AudienceNetworkActivity"
+    },
+    {
+      "type": "manifest_component",
+      "name": "com.google.android.gms.ads.AdActivity"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.google.android.gms.ads.formats.UnifiedNativeAdView",
+      "layout": "res/layout/gnt_medium_template_view.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.google.android.gms.ads.formats.MediaView",
+      "layout": "res/layout/gnt_medium_template_view.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.NativeAdLayout",
+      "layout": "res/layout/layout_ad_native_fb.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.MediaView",
+      "layout": "res/layout/layout_ad_native_fb.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.NativeAdLayout",
+      "layout": "res/layout/splash_view_native.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.MediaView",
+      "layout": "res/layout/splash_view_native.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.AdIconView",
+      "layout": "res/layout/splash_view_native.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.NativeAdLayout",
+      "layout": "res/layout/activity_native_ad.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.MediaView",
+      "layout": "res/layout/activity_native_ad.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.NativeAdLayout",
+      "layout": "res/layout-v17/activity_native_ad.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.facebook.ads.MediaView",
+      "layout": "res/layout-v17/activity_native_ad.xml"
+    }
+  ],
+  "ad_layouts": [
+    {
+      "layout_file": "res/layout/gnt_medium_template_view.xml",
+      "views": [
+        {
+          "view_class": "com.google.android.gms.ads.formats.UnifiedNativeAdView",
+          "id_name": "native_ad_view",
+          "id_int_hex": "0x7f0a01d8"
+        },
+        {
+          "view_class": "com.google.android.gms.ads.formats.MediaView",
+          "id_name": "media_view",
+          "id_int_hex": "0x7f0a01a7"
+        }
+      ],
+      "likely_ad_type": "unknown"
+    },
+    {
+      "layout_file": "res/layout/layout_ad_native_fb.xml",
+      "views": [
+        {
+          "view_class": "com.facebook.ads.NativeAdLayout",
+          "id_name": "ad_layout_nal",
+          "id_int_hex": "0x7f0a004a"
+        },
+        {
+          "view_class": "com.facebook.ads.MediaView",
+          "id_name": "ad_mv_mediaview",
+          "id_int_hex": "0x7f0a004d"
+        }
+      ],
+      "likely_ad_type": "native_ad"
+    },
+    {
+      "layout_file": "res/layout/splash_view_native.xml",
+      "views": [
+        {
+          "view_class": "com.facebook.ads.NativeAdLayout",
+          "id_name": "ad_layout_nal",
+          "id_int_hex": "0x7f0a004a"
+        },
+        {
+          "view_class": "com.facebook.ads.MediaView",
+          "id_name": "ad_mv_mediaview",
+          "id_int_hex": "0x7f0a004d"
+        },
+        {
+          "view_class": "com.facebook.ads.AdIconView",
+          "id_name": "ad_aiv_icon",
+          "id_int_hex": "0x7f0a0046"
+        }
+      ],
+      "likely_ad_type": "native_ad"
+    },
+    {
+      "layout_file": "res/layout/activity_native_ad.xml",
+      "views": [
+        {
+          "view_class": "com.facebook.ads.NativeAdLayout",
+          "id_name": "fb_native_parent",
+          "id_int_hex": "0x7f0a011a"
+        },
+        {
+          "view_class": "com.facebook.ads.MediaView",
+          "id_name": "fb_native_media_view",
+          "id_int_hex": "0x7f0a0119"
+        }
+      ],
+      "likely_ad_type": "native_ad"
+    },
+    {
+      "layout_file": "res/layout-v17/activity_native_ad.xml",
+      "views": [
+        {
+          "view_class": "com.facebook.ads.NativeAdLayout",
+          "id_name": "fb_native_parent",
+          "id_int_hex": "0x7f0a011a"
+        },
+        {
+          "view_class": "com.facebook.ads.MediaView",
+          "id_name": "fb_native_media_view",
+          "id_int_hex": "0x7f0a0119"
+        }
+      ],
+      "likely_ad_type": "native_ad"
+    }
+  ],
+  "state_ad_scores": {
+    "ca1e95/7c21b9": 0.8,
+    "db62c1/372b9e": 0.4,
+    "db62c1/4d4648": 1.0,
+    "db62c1/4b5b5c": 0.8,
+    "ca1e95/4d4648": 1.0,
+    "db62c1/547c82": 0.4,
+    "ca1e95/4b5b5c": 0.8,
+    "ca1e95/372b9e": 0.4,
+    "ca1e95/547c82": 0.4,
+    "db62c1/7c21b9": 0.8
+  },
+  "visited_states": [
+    "ca1e95/7c21b9",
+    "db62c1/372b9e",
+    "ca1e95/cb8980",
+    "db62c1/4d4648",
+    "db62c1/4b5b5c",
+    "db62c1/cb8980",
+    "ca1e95/4d4648",
+    "db62c1/547c82",
+    "db62c1",
+    "3629eb",
+    "ac6551",
+    "ca1e95/4b5b5c",
+    "ca1e95",
+    "ca1e95/372b9e",
+    "ca1e95/547c82",
+    "db62c1/7c21b9"
+  ],
+  "discovered_ads": [
+    {
+      "state_id": "ca1e95/7c21b9",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.GameActivity",
+      "ad_score": 0.8,
+      "ad_views": [
+        {
+          "view_str": "508f2cdf20f8a156cbc09dafed75c3cc",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/op_iv",
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "5887b7cc337b1202237ee2975e0c1bf2",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/ads_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    },
+    {
+      "state_id": "db62c1/4d4648",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.MainActivity",
+      "ad_score": 1.0,
+      "ad_views": [
+        {
+          "view_str": "3143b570554db143facb33cd3fb2b282",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_lib_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        },
+        {
+          "view_str": "2096832085f6997b407d8240869569a7",
+          "class": "android.widget.ImageView",
+          "resource_id": null,
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "a065a510ef6c4c9a2d3f92895292f917",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_explore_item_ad",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'ad'"
+          ]
+        },
+        {
+          "view_str": "dfa959a4b46520363d5821d9091fe37d",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_explore_item_ad",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'ad'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    },
+    {
+      "state_id": "db62c1/4b5b5c",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.GameActivity",
+      "ad_score": 0.8,
+      "ad_views": [
+        {
+          "view_str": "508f2cdf20f8a156cbc09dafed75c3cc",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/op_iv",
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "5887b7cc337b1202237ee2975e0c1bf2",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/ads_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    },
+    {
+      "state_id": "ca1e95/4d4648",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.MainActivity",
+      "ad_score": 1.0,
+      "ad_views": [
+        {
+          "view_str": "3143b570554db143facb33cd3fb2b282",
+          "class": "android.widget.FrameLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_lib_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        },
+        {
+          "view_str": "2096832085f6997b407d8240869569a7",
+          "class": "android.widget.ImageView",
+          "resource_id": null,
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "a065a510ef6c4c9a2d3f92895292f917",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_explore_item_ad",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'ad'"
+          ]
+        },
+        {
+          "view_str": "dfa959a4b46520363d5821d9091fe37d",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/frg_explore_item_ad",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'ad'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    },
+    {
+      "state_id": "ca1e95/4b5b5c",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.GameActivity",
+      "ad_score": 0.8,
+      "ad_views": [
+        {
+          "view_str": "508f2cdf20f8a156cbc09dafed75c3cc",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/op_iv",
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "5887b7cc337b1202237ee2975e0c1bf2",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/ads_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    },
+    {
+      "state_id": "db62c1/7c21b9",
+      "activity": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting/com.skull.coloringbook.GameActivity",
+      "ad_score": 0.8,
+      "ad_views": [
+        {
+          "view_str": "508f2cdf20f8a156cbc09dafed75c3cc",
+          "class": "android.widget.ImageView",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/op_iv",
+          "text": null,
+          "ad_score": 0.3,
+          "reasons": [
+            "Large image without text (possible ad banner)"
+          ]
+        },
+        {
+          "view_str": "5887b7cc337b1202237ee2975e0c1bf2",
+          "class": "android.widget.LinearLayout",
+          "resource_id": "skull.free.coloring.game.colorbynumber.paintbynumber.oilpainting:id/ads_banner",
+          "text": null,
+          "ad_score": 0.5,
+          "reasons": [
+            "Resource ID contains strong ad indicator 'banner'"
+          ]
+        }
+      ],
+      "screenshot": ""
+    }
+  ],
+  "ad_network_traffic": [],
+  "ad_related_activities": [],
+  "potential_ad_triggers": []
+}

@@ -1,0 +1,234 @@
+{
+  "apk_hash": "D2A7645E7F9859F96E4B983101C369BF84D473EE3D14E987B84A4ABA49C93BD3",
+  "app_info": {
+    "package_name": "com.picolina.aymane.serhani",
+    "main_activity": "com.picolina.aymane.serhani.MainActivity"
+  },
+  "ad_libraries": [
+    "Google AdMob"
+  ],
+  "ad_components": [
+    {
+      "type": "manifest_component",
+      "name": "com.google.android.gms.ads.AdActivity"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.google.android.gms.ads.AdView",
+      "layout": "res/layout/content_main.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.google.android.gms.ads.AdView",
+      "layout": "res/layout/activity_main3.xml"
+    },
+    {
+      "type": "layout_view",
+      "name": "com.google.android.gms.ads.AdView",
+      "layout": "res/layout-v17/content_main.xml"
+    }
+  ],
+  "ad_layouts": [
+    {
+      "layout_file": "res/layout/content_main.xml",
+      "views": [
+        {
+          "view_class": "com.google.android.gms.ads.AdView",
+          "id_name": "adView",
+          "id_int_hex": "0x7f08001a"
+        }
+      ],
+      "likely_ad_type": "unknown"
+    },
+    {
+      "layout_file": "res/layout/activity_main3.xml",
+      "views": [
+        {
+          "view_class": "com.google.android.gms.ads.AdView",
+          "id_name": "adView",
+          "id_int_hex": "0x7f08001a"
+        }
+      ],
+      "likely_ad_type": "unknown"
+    },
+    {
+      "layout_file": "res/layout-v17/content_main.xml",
+      "views": [
+        {
+          "view_class": "com.google.android.gms.ads.AdView",
+          "id_name": "adView",
+          "id_int_hex": "0x7f08001a"
+        }
+      ],
+      "likely_ad_type": "unknown"
+    }
+  ],
+  "state_ad_scores": {},
+  "visited_states": [
+    "b1a47a",
+    "638515",
+    "4662c1",
+    "69b0fd",
+    "09aff5",
+    "bdaa07",
+    "302bdf",
+    "79130a",
+    "312fa6",
+    "7bff85",
+    "38961e",
+    "e1fb55",
+    "5c7efb",
+    "07e2e7",
+    "401904",
+    "5800c7",
+    "04aec3",
+    "e3f97e"
+  ],
+  "discovered_ads": [],
+  "ad_network_traffic": [],
+  "ad_related_activities": [
+    "com.google.android.gms.ads.AdActivity",
+    "com.picolina.aymane.serhani.Main3Activity",
+    "com.picolina.aymane.serhani.MainActivity"
+  ],
+  "potential_ad_triggers": [
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onCreate",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onPause",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onPause' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onRestart",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onRestart' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onResume",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onResume' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onSaveInstanceState",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onSaveInstanceState' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onStart",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onStart' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "onStop",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'onStop' calls ad API: com.google.android.gms.ads.AdActivity->finish",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.google.android.gms.ads.AdActivity",
+      "method": "setContentView",
+      "description": "Class 'com.google.android.gms.ads.AdActivity' Method 'setContentView' calls ad API: com.google.android.gms.ads.AdActivity->zzdd",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onBackPressed",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onBackPressed' calls ad API: com.google.android.gms.ads.InterstitialAd->setAdListener",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onBackPressed",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onBackPressed' calls ad API: com.google.android.gms.ads.InterstitialAd->show",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onBackPressed",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onBackPressed' calls ad API: com.google.android.gms.ads.InterstitialAd->isLoaded",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdView->loadAd",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd->loadAd",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdRequest$Builder->build",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdRequest$Builder-><init>",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd->setAdUnitId",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.Main3Activity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.Main3Activity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd-><init>",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdRequest$Builder->build",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdView->loadAd",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd->loadAd",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.AdRequest$Builder-><init>",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd->setAdUnitId",
+      "importance": 1.0
+    },
+    {
+      "activity": "com.picolina.aymane.serhani.MainActivity",
+      "method": "onCreate",
+      "description": "Class 'com.picolina.aymane.serhani.MainActivity' Method 'onCreate' calls ad API: com.google.android.gms.ads.InterstitialAd-><init>",
+      "importance": 1.0
+    }
+  ]
+}
